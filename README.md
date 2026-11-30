@@ -1,6 +1,6 @@
-# Tower Elite — Complete AI Dev Pipeline (ELVTR Assignment #7)
+**PLAY TOWER ELITE:** PENDING — public browser game URL not yet verified. The playable URL must replace this line before submission.
 
-**PLAYABLE GAME:** **PENDING — public browser link not yet verified.** The final playable URL must be placed at the very top of this README before submission.
+# Tower Elite — Complete AI Dev Pipeline (ELVTR Assignment #7)
 
 **Pipeline execution video:** PENDING — public recording of real execution, with relevant generated outputs and engine integration.
 
@@ -15,10 +15,10 @@ The development pipeline uses three bounded roles: **Lead Architect → Systems 
 ## What this repository contains
 
 - `pipeline/runnable_deterministic_crew/` — actual historical Python coordination code with a **simulated** three-agent demo, structured game-specific outputs, and deterministic tests.
-- `agents/` and `config/` — sanitized **examples**, not copies of installed runtime settings.
+- `agents/` and `config/` — sanitized illustrative examples; `pipeline/claude_coordinator_reference/.claude/agents/` contains historical actual agent definitions from the staging archive, clearly marked as superseded gameplay canon.
 - `evidence/public/historical_run_2026-10-29.md` — separately recorded live Claude/NeoStack three-agent session; the parent Claude session orchestrated it, **not** the Python coordinator.
-- `docs/` — architecture, integration limitations, cost-evidence methodology and audit.
-- `scripts/` — cost-comparison tooling if published following review.
+- `docs/` — architecture, integration limitations, cost-evidence methodology, video recording plan, and the audit.
+- `scripts/cost_report.py` and `tests/test_cost_report.py` — stage-level cost comparison tooling, with synthetic unit tests (not measured savings).
 
 This is an **educational evidence repository**, not the proprietary Unreal project. Historical examples may use a rules snapshot different from the current production build. No artifact is claimed to be in the playable build without a matching commit, human approval and build evidence.
 
@@ -56,4 +56,4 @@ A separately recorded **October 29, 2026** session used three real Claude/NeoSta
 
 ## Privacy and IP
 
-© 2026 Nu-Beings Inc. All rights reserved. No Unreal game source, assets, credentials, deployment keys or internal network details are published here. A public repository does not automatically grant a license to reuse the code.
+© 2026 Nu-Beings Inc. All rights reserved. No Unreal game source, assets, credentials, deployment keys or internal network details are published here. A public repository does not automatically grant a license to reuse the code. The original historical agent prompts encode some obsolete gameplay requirements and are for archival reference only.
