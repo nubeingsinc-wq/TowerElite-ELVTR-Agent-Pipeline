@@ -1,0 +1,25 @@
+{
+  "note": "ILLUSTRATIVE ONLY — not the original installed runtime configuration",
+  "task_id": "REPLACE_WITH_APPROVED_TASK",
+  "execution_mode": "manual_approval_required",
+  "agents": [
+    "lead_architect",
+    "systems_engineer",
+    "qa_validator"
+  ],
+  "permissions": {
+    "agent_read_only": true,
+    "coordinator_writes_only_to": "isolated_runs",
+    "production_unreal_writes": false,
+    "automatic_spending": false,
+    "heartbeat": false,
+    "scheduled_tasks": false
+  },
+  "usage_policy": {
+    "token_cap": "SET_AND_APPROVE",
+    "max_retries": 0,
+    "manual_approval_each_live_run": true
+  },
+  "unreal_project": "NOT_INCLUDED_IN_PUBLIC_REPOSITORY",
+  "secrets": "NEVER_STORE_HERE"
+}

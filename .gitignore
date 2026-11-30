@@ -1,0 +1,34 @@
+# Private runs, environment settings, and credentials
+.env
+.env.*
+!.env.example
+**/evidence/private/
+logs/
+raw/
+runs/
+**/secrets*/
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+# Unreal source assets and archived builds
+*.uasset
+*.umap
+*.pak
+*.ucas
+*.utoc
+*.uproject
+*.ubulk
+*.uexp
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mkv
+*.mov
+# Tooling
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

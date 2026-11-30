@@ -1,0 +1,19 @@
+{
+  "_evidence_status": "ILLUSTRATIVE_EXAMPLE_NOT_LIVE_OUTPUT",
+  "pipeline": "lead_architect > systems_engineer > qa_validator > human_review",
+  "task_id": "EXAMPLE-ONLY",
+  "plan": {
+    "scope": "Sandbox-only test artifact; no actual game files"
+  },
+  "engineering": {
+    "files": [
+      "sample_artifact.json"
+    ],
+    "unreal_build_status": "not_run"
+  },
+  "qa": {
+    "verdict": "needs_engine_test",
+    "evidence": "Static example only"
+  },
+  "human_approved_for_production": false
+}

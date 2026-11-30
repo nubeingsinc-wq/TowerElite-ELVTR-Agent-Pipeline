@@ -1,0 +1,14 @@
+{
+  "description": "SCHEMA ILLUSTRATION, NOT A MEASURED RUN",
+  "run_id": "YOUR-RUN-ID",
+  "stage": "lead_architect",
+  "source_type": "local_inference",
+  "model": "MODEL-IF-KNOWN",
+  "reported_tokens": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cache_read_input_tokens": null,
+  "cache_creation_input_tokens": null,
+  "api_cost_usd": null,
+  "source_reference": "PRIVATE-LOG-REFERENCE"
+}
