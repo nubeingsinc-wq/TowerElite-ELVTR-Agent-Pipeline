@@ -1,0 +1,30 @@
+{
+  "game": "Tower Elite",
+  "engine": "Unreal Engine 5.8.4",
+  "scope": "historical Revision K and L combat reference subset",
+  "source_note": "Historical demonstration values. Verify against current production before any integration.",
+  "weapons": [
+    {
+      "name": "FlameCannon",
+      "damage": 12.5,
+      "recharge_seconds": 5
+    },
+    {
+      "name": "FreezeCannon",
+      "damage": 7.5,
+      "recharge_seconds": 3
+    }
+  ],
+  "thermal_shock": {
+    "trigger": "same team Freeze then Flame on same enemy module",
+    "window_seconds": 2,
+    "bonus_damage": 12.5
+  },
+  "projected_shield": {
+    "active_seconds": 10,
+    "recharge_seconds": 10,
+    "blocks_flame": true,
+    "blocks_freeze": true
+  },
+  "authoritative_integration": "Existing game combat coordinator remains authoritative; this is not a production change."
+}

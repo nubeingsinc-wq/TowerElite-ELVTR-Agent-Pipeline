@@ -1,0 +1,23 @@
+{
+  "game": "Tower Elite",
+  "run_mode": "demo",
+  "status": "PASS",
+  "three_agent_handoffs": [
+    {
+      "agent": "01 Lead Architect",
+      "status": "PASS",
+      "output_sha256": "2014942070a6b257d88219e0fe319b400cbb059d5a3e413de846251615579bbb"
+    },
+    {
+      "agent": "02 Systems Engineer",
+      "status": "PASS",
+      "output_sha256": "b0663914ac494ccb440db521a9e606c780c49037421a55a6433421fdf8b43cfd"
+    },
+    {
+      "agent": "03 QA Validator",
+      "status": "PASS",
+      "output_sha256": "b7c9173d26e643c34a31fd949c3b7203e29ce711b476b3362892880c128bd3c0"
+    }
+  ],
+  "unreal_validation": "NOT RUN"
+}

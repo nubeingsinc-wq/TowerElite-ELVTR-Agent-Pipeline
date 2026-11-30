@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "expected_damage": 12.5,
+      "id": "TE-RK-01",
+      "situation": "Flame direct hit, no projected shield"
+    },
+    {
+      "expected_damage": 7.5,
+      "id": "TE-RK-02",
+      "situation": "Freeze direct hit, no projected shield"
+    },
+    {
+      "expected_damage": 32.5,
+      "id": "TE-RK-03",
+      "situation": "Freeze then Flame on same module within 2 seconds"
+    },
+    {
+      "expected_damage": 0,
+      "id": "TE-RK-04",
+      "situation": "Freeze hit against active projected Shield Generator field"
+    },
+    {
+      "expected_damage": 0,
+      "id": "TE-RK-05",
+      "situation": "Flame hit against active projected Shield Generator field"
+    }
+  ],
+  "game": "Tower Elite"
+}

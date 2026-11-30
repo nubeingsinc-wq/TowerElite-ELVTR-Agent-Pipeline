@@ -1,0 +1,8 @@
+flowchart TD
+    H[Human Director approves run] --> I[Historical Tower Elite rules]
+    I --> A[Lead Architect]
+    A -->|Plan JSON| E[Systems Engineer]
+    E -->|CSV and test cases| Q[QA Validator]
+    Q -->|Pass| O[Write proposed outputs]
+    Q -->|Fail| S[Stop]
+    O --> R[Human approval and separate Unreal integration]
